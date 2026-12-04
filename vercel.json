@@ -1629,6 +1629,11 @@
             "statusCode": 301
         },
         {
+            "source": "/blog/peer-reviewed-paper-don-t-forget-to-feed-the-bots",
+            "destination": "https://hstalks.com/article/12810/dont-forget-to-feed-the-bots-how-to-identify-and-r/",
+            "statusCode": 301
+        },
+        {
             "source": "/blog/startup-seo-it-depends-part-i",
             "destination": "/blog",
             "statusCode": 301
