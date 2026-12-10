@@ -1619,6 +1619,11 @@
             "statusCode": 301
         },
         {
+            "source": "/blog/course-tech-seo-101-training",
+            "destination": "https://sitebulb.com/auditing-fundamentals/",
+            "statusCode": 301
+        },
+        {
             "source": "/blog/webinar-ai-skills-for-seo-workflows",
             "destination": "https://www.youtube.com/watch?v=C9orgNQRFi0",
             "statusCode": 301
@@ -1640,7 +1645,17 @@
         },
         {
             "source": "/services",
-            "destination": "/services/seo",
+            "destination": "/services/content-marketing",
+            "statusCode": 301
+        },
+        {
+            "source": "/services/conten",
+            "destination": "/services/analyti",
+            "statusCode": 301
+        },
+        {
+            "source": "services/analyti",
+            "destination": "services/analyti",
             "statusCode": 301
         },
         {
